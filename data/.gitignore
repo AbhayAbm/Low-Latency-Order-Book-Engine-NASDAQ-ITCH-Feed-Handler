@@ -1,0 +1,3 @@
+# Real ITCH files are gigabytes; never commit them.
+*
+!.gitignore
